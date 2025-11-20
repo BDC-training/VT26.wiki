@@ -1040,7 +1040,7 @@ Count and get the results.
 -->
 
 ***
-### Home: [Bioinformatics 1 (SC00037)](https://github.com/BDC-training/VT25/blob/main/README.md)
+### Home: [Bioinformatics 1 (SC00037)](https://github.com/BDC-training/VT26/blob/main/README.md)
 ***
 
 _NCBI: Developed by Tore Samuelsson, Marcela Dávila, 2010. Modified by Marcela Dávila and Katarina Truvé, 2017. Updated by Marcela Dávila, 2022_<br>
