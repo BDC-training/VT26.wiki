@@ -640,7 +640,7 @@ You will see how these mutations are located where the main process, the reverse
 
 
 ***
-### Home: [Bioinformatics 1 (SC00037)](https://github.com/BDC-training/VT25/wiki)
+### Home: [Bioinformatics 1 (SC00037)](https://github.com/BDC-training/VT26/wiki)
 ***
 
 _Developed by Tore Samuelsson and Marcela Dávila, 2010._
