@@ -1,4 +1,4 @@
-### Course: VT25 Unix applied to genomic data (SC00036)
+### Course: VT26 Unix applied to genomic data (SC00036)
 <hr>
 
 **In this exercise, we will prioritize possible disease causing mutations**
@@ -116,7 +116,7 @@ Repeat the same annotation for the other ``vcf`` files. Try to use a ``for loop`
 >**Q6. Where do you find the largest number of mutations with respect to their genomic location? How many non-synonymous mutations are shared across all samples?**
 
 ***
-### Home: [Unix applied to genomic data](https://github.com/BDC-training/VT25/tree/main) 
+### Home: [Unix applied to genomic data](https://github.com/BDC-training/VT26/tree/main) 
 ***
 _Developed by Marcela Davila, 2018._
 _Modified by Marcela Dávila, 2021._
