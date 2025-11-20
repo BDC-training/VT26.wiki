@@ -1,4 +1,4 @@
-_Course: VT25 Bioinformatics 1 (SC00037)_
+_Course: VT26 Bioinformatics 1 (SC00037)_
 <hr>
 
 **The aim of these exercises is to introduce you to:**
