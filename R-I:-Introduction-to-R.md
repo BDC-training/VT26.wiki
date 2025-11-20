@@ -1,4 +1,4 @@
-_Course: VT2 R programming (SC00035)_
+_Course: VT26 R programming (SC00035)_
 <hr>
 
 # Getting Started
