@@ -540,25 +540,12 @@ Metabolism                                -> Metabolism
 
 Click on ``Gene_Ontology`` within the **Annotation Summary Results**:
 
->Q18. Why are there some terms in ``red``?
-
-<!--<details>
-  <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-
-<img src="func_david_red.png" width="100%">
-<hr>
-
-```
-Red annotation categories denote DAVID defined defaults
-```
-</details><br>-->
-
 Click on the ``Chart`` button of the **GOTERM_BP_1**. This will open a window with the GO terms of all your proteins. 
 
 * Display the ``Options`` menu 
 * Set the ``EASE`` field to ``0.001``. EASE is a modified Fisher Exact p-value for gene-enrichment analysis
-* Make sure only ``Fold Enrichment`` and ``FDR`` are selected
-* Rerun
+* Click on ``Column Visibility`` and make sure only ``Fold Enrichment`` and ``FDR`` are selected
+* Update table
 
 The ``_1`` points to the highest level of the GO tree, thus it provides low specificity, just have a look at the resulting terms in your Functional Annotation chart.
 
@@ -572,7 +559,7 @@ The ``_1`` points to the highest level of the GO tree, thus it provides low spec
 
 Check the ``Chart`` for the **GOTERM_BP_3**:
 
->Q19. At which level do you find the terms you found at the Gene Ontology webpage? 
+>Q18. At which level do you find the terms you found at the Gene Ontology webpage? 
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -592,7 +579,7 @@ All are at different levels, which one to choose, the more specific the more dat
 
 Let's investigate the Pathways, so look at the ``Chart`` from the **REACTOME_PATHWAY** and rerun with the options we used for the GOTERMS. 
 
->Q20. Do you find the top pathways you got at the REACTOME webpage? 
+>Q19. Do you find the top pathways you got at the REACTOME webpage? 
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -613,7 +600,7 @@ yes          Metabolism
 </details><br>-->
 
 
->Q21. Are there any relevant OMIM terms related to your dataset?
+>Q20. Are there any relevant OMIM terms related to your dataset?
 
 
 <!--<details>
@@ -638,7 +625,7 @@ As you may see, the data to analyse tends to be a lot! especially because there 
 * Make sure only ``Fold Enrichment`` and ``FDR`` are selected
 * Rerun
 
->Q22. How many clusters were found? Do you think they are correctly clustered?
+>Q21. How many clusters were found? Do you think they are correctly clustered?
 
 
 <!--<details>
@@ -661,7 +648,7 @@ As you may see, the data to analyse tends to be a lot! especially because there 
 Input the list of significant proteins, analyze and browse the results. Note that you need the ``ENTREZ gene symbols`` as input, you can use DAVID's ``Gene ID Conversion`` tool for this purpose.
 
 
->Q23. Are the results similar to what you have obtained so far?
+>Q22. Are the results similar to what you have obtained so far?
 
 
 <!--<details>
@@ -683,4 +670,4 @@ Input the list of significant proteins, analyze and browse the results. Note tha
 ### Home: [Bioinformatics 1  (SC00037)](https://github.com/BDC-training/VT26/wiki)
 ***
 
-_Developed by Katarina Truvé and Marcela Dávila, 2018. Modified by Marcela Dávila, 2022. by Marcela Dávila, 2022._
+_Developed by Katarina Truvé and Marcela Dávila, 2018. Modified by Marcela Dávila, 2022. by Marcela Dávila, 2022. by Daniel Schmitz, 2026
