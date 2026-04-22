@@ -87,7 +87,7 @@ You can use the function `ncol()` to find out the number of columns in your data
     <summary>Solution</summary>
   
     ```R
-    for (i in 2:ncol(data) {
+    for (i in 2:ncol(data)) {
       m <- mean(data[,i])
       s <- sd(data[,i])
       z <- (data[,i]-m)/s
@@ -104,7 +104,7 @@ You can use the function `ncol()` to find out the number of columns in your data
     <summary>Solution</summary>
   
     ```R
-    for (i in 2:ncol(data) {
+    for (i in 2:ncol(data)) {
       m <- mean(data[,i])
       s <- sd(data[,i])
       z <- (data[,i]-m)/s
